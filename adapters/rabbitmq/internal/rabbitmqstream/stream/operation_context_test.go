@@ -400,3 +400,56 @@ func TestResponseRetirementDoesNotCloseReaderOwnedChannels(t *testing.T) {
 	resp.code <- Code{id: responseCodeOk}
 	resp.data <- int64(1)
 }
+
+func TestStreamExistsContextReturnsFalseWhenMetadataOmitsStream(t *testing.T) {
+	c, _, peer := pipeContextClient(t)
+	readerDone := make(chan struct{})
+	go func() { c.handleResponse(); close(readerDone) }()
+	t.Cleanup(func() { _ = peer.Close(); <-readerDone })
+	serverDone := make(chan error, 1)
+	go func() {
+		request, err := readContextTestFrame(peer)
+		if err != nil {
+			serverDone <- err
+			return
+		}
+		if len(request) < 8 || binary.BigEndian.Uint16(request) != commandMetadata {
+			serverDone <- fmt.Errorf("unexpected request frame %x", request)
+			return
+		}
+		body := &bytes.Buffer{}
+		writeUShort(body, uShortEncodeResponseCode(commandMetadata))
+		writeShort(body, version1)
+		writeUInt(body, binary.BigEndian.Uint32(request[4:8]))
+		writeUInt(body, 0) // brokers
+		writeUInt(body, 0) // streams: the requested stream is omitted
+		frame := &bytes.Buffer{}
+		writeUInt(frame, uint32(body.Len()))
+		frame.Write(body.Bytes())
+		_, err = peer.Write(frame.Bytes())
+		serverDone <- err
+	}()
+	result := make(chan bool, 1)
+	panicked := make(chan any, 1)
+	go func() {
+		defer func() {
+			if recovered := recover(); recovered != nil {
+				panicked <- recovered
+			}
+		}()
+		result <- c.StreamExistsContext(context.Background(), "missing")
+	}()
+	select {
+	case exists := <-result:
+		if exists {
+			t.Fatal("stream omitted from metadata reported as existing")
+		}
+	case recovered := <-panicked:
+		t.Fatalf("StreamExistsContext panicked on omitted stream: %v", recovered)
+	case <-time.After(2 * time.Second):
+		t.Fatal("StreamExistsContext did not return")
+	}
+	if err := <-serverDone; err != nil {
+		t.Fatal(err)
+	}
+}

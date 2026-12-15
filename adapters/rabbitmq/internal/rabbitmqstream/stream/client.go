@@ -1081,6 +1081,9 @@ func (c *Client) StreamExistsContext(ctx context.Context, stream string) bool {
 	}
 
 	streamMetadata := streamsMetadata.Get(stream)
+	if streamMetadata == nil {
+		return false
+	}
 	return streamMetadata.responseCode == responseCodeOk
 }
 
