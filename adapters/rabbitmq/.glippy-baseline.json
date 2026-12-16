@@ -1,0 +1,1048 @@
+{
+  "schema_version": 2,
+  "entries": [
+    {
+      "rule_id": "resource-not-closed",
+      "path": "aaa_mutation_contract_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "075fc650282cabb8c93d0a5e39fbce7939bf4b9b6335dce69d8c20bbf32370de",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "aaa_mutation_contract_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "3b459bf9ca22d3e39a49ba808b44b1d16a79e50a1e24a42ff6b1033288fd1ff9",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "aaa_mutation_contract_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "443b87fa4e866a0e6a45fb57cda6343859fa85da7e3088fda76e7de5ebc3a6b0",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "aaa_mutation_contract_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "7919881fe08554a087f4783d999b86b2320679979f31fec1162417d6c236611c",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "aaa_mutation_contract_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "7e29053d6aeec55a38cbe69b9835e801d1cfe163797792146251c7206f2977f2",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "aaa_mutation_contract_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "a7689f93f58394af21a343058d7500c062f4e5deaf1437037ff73f3da8cb1c89",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "boundary_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "207ec88840240a26cfbd224a138529f61bb05ecfe8303f303b9dcd1529ef0ddd",
+      "count": 3
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "boundary_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "303c6acf40cbd92afa35b23adfa533fcbf13e7ea552a2319c45a907e7202daf3",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "boundary_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "5e3f76eb95ce89fec3dc70163b6664c8caca45458ad49858c58ce40d67cd3b6c",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "boundary_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "6bdc2036e6cd194cb968dff8ab4b1f5db7d156d2b404c1946d2c998deb1f2a3c",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "boundary_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "6e01e3201795aa1e2287fb481f7257cd798c52d4596edb28a2f9d3f8a24fbf45",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "boundary_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "70c6efff67871e672c2c4f13d27e60b40517e7960ce188bfa91c3a9b5056f604",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "boundary_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "771a7a6d5e5226cf8a51258c9dbc96f511b5f53149a5f54a0d20dd4f8cc84ac5",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "boundary_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "870d1b06facebcf6fbe5b9f62b0349fb194f39be0693b53cebab0d7ae77cf291",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "boundary_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "88d7fa374888a323379644e0bb6d5d79d58a05210c06c78f547e769f6e856ef8",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "boundary_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "9cb6b6edd6e3b925f4eb02ea36529f1b59cd386e34bce7c60bcd754f8f7ba0ad",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "boundary_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "a649e92594b44bf65b050d309b5dbfd1dd78a2ba770c522860bfc44e148bc222",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "boundary_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "ad6fe1a83c1b6c79a45cfa4416ea316e3d3225398cdd817b6d69ac5dd5f1ae5c",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "boundary_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "aea46893200f03189728f7a9af6f72d761ec56d365675ca3be5ad8637e96f151",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "boundary_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "dac3478b4e46177fe20b673824e1bf35509b1316f445d870384fee2e669c60ea",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "boundary_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "e23cbbc1c7bd87d7f2632810c62c6a1e9bf7bc80b2565edc695edb37f93de920",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "boundary_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "ecef7407df5dd651c3dad66525bbbf8d639d991f203fe7de8fed2792c6f86374",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "boundary_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "f1067fd1d883f57354283890741ca40634bc902dfae43f6d1f9694a3d70ca866",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "boundary_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "f4ef2bd8039d04cd8f2cf575adc2591e10587fcc7a483dac911d3d881df154bc",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "boundary_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "fb8a8ed783ad5599a48f32a2673d102abf06496bda1009f030566e36f1a64305",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "client.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "00a9053d5d1ebef63b4c9b6dd2823d604ba6000d4d56b4d19b34f89a42c19892",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "client.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "a6d381fd01b8bda8400deec31ce2cb707d11aca28212ad10c0df53ab92fd49f5",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "client.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "1483a4c862f0bfeb4ed9d5bb6b9dc19dfb8992361a356022f9158013064c94c6",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "client.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "c3d284c01069a31688c5b60a7fbd32e2c636f8e27c1abe79b95e9b69e48e33bc",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "client_test.go",
+      "message_key": "nil-dereference",
+      "source_fingerprint": "a2e8cff97bc86717c24f1e4420a360757d9cb315fecdc353c10c419c5293d060",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "client_test.go",
+      "message_key": "nil-dereference",
+      "source_fingerprint": "d786b6b22dd402bbd8493d93317f2e688937439f94ad4de159c83fcd4e958bed",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "client_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "5ae434ea4b847cab3499afc28ba8a6a72bae0c5993f79026d1d2b6a387db55d5",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "client_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "c8ee95547aef07655b1930a9bd621fcdaf264f03e1233014b53ad152eee09b90",
+      "count": 3
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "client_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "16deb5d9706d31be59302336e4886b26659b52729118a3ebb6f6d2dc631e8481",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "client_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "2f8b021ddda5de2dcf28227d425af692384bd5b16f3b09ab2c26d5888e83e8e5",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "client_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "51e78120cb3596c967550995258c73062e89a7189b4570c54e7a7119afb55533",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "client_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "54c47fd7b12b9222493ae4158ba260e62238f314e774214ebcbc2f8e7d48e768",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "client_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "5c2488f93b884ecc3b506d0eb447ebe9f203094fe852332036706ae597b20128",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "client_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "634cdc3826fcfc816a196929241e98868ff6adc171725396d99028a76b62b857",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "client_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "7155b97cc0e81d94cb683caaaec6e41baf104eddaa17c7336d41876fad98611f",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "client_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "7ec71eb628303543e4702132156105fff97afe0a01bbe2403dc741608ba3fca1",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "client_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "8ba3a1ceb25d01197caefbbcbacb143f21fb3d147476f41fa0fc655747230f89",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "client_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "a304aa4fe46f600fd810df52a397e438e84a6a618387e538c1cff5878c37237b",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "client_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "a6cdd8cd55c049f277551cdb28a12969352e24dff2dea07ef250ed57a55db837",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "client_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "aa26218f74748d54a58996d9853384a93332f39adabd30e89fd608fecd56a49d",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "client_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "b055f4b994c22fd1ed88dcec3100d998b2d191e73cccc2a24e5c5bb3088710f6",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "client_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "b334b4270572bb6b34df4602c046cc57d9e62180922721504e74e36c2ffd5be3",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "client_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "c3b40cf49664aa0037c6fd8265e3ca7aec6825045f9fd30ef8da4dcc62321508",
+      "count": 2
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "client_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "d9118e0951bc851bbf1b10bd76aa3dfb6d474e1bd3e61910360856222cfa5c3d",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "client_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "dcb5a356179061fa99f2abd4dad10480684fa75438aef2b6420cdd31b31649e9",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "client_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "ddd6556aca40156be4548ad345aa3dc9af6456207de76cbb8294dd5da7117923",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "client_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "e2ecb6a990a541ea158dc91df7a7e942797ed5e788478cb0e23ee7aa15083fd4",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "consumer.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "0e86689afd3bccd7e88662a6fbdf572f0c47f9a3da5d1d07d8521adcd12b9b19",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "consumer.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "718bbb9d8145f6dc581f06006b780b898c02ed208e53f3221cb7a379f8622e85",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "consumer.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "9611483dfde244946ef4fa20431ecdcfaf4e2c3ad9aa7665f43f616266845c5b",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "consumer_notification_join_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "fa49e1b50af00affcd7712c0a8eebae233cfb9700df8d11806add4d9f838a6a7",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "consumer_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "01b6fccad87f94d98fdbc7d31b0b3481bb37d3d237daa81f8df2c135c435fa15",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "consumer_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "05420dfd9492ab3ba559556df2d9b10fbbca4906699a68e53f7e812cd2c4a92a",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "consumer_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "0eabd87987cb546ebc684abc2023c59f5f7e051afcb72d47ded7be250b498580",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "consumer_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "1ca2b8e6a39d738f1b385345ff7adc956a78f4ea5b733e2c2b12fe56acb0bf1b",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "consumer_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "2411ba103e3ad403349676bf14c354e9c7f30db4f3c41086e9347c2c8d65c94e",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "consumer_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "27809e40f0a7928b8f3e3a82ce6517fd0a450d03edd2f80fd3a8c791aa51aabc",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "consumer_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "2f6fab298c5b1521b8d6abb1785f200391b1ddbd4b2460973fcfd723f9bfbd92",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "consumer_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "3f6c691df79d35f5dec91a37b6f60657aa7091250da24c7344d1b6ad638016b2",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "consumer_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "53b38852ef9115a9b5c88634ae9da4a43ecebbf6d49e5a4f0e383eab454d2f65",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "consumer_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "74d3dc83c1a3696a58ba99e124c97fb4001cd342f8ffb3cc21fc9cb90e4f3345",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "consumer_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "8a9d00d631174a12c959911c700e9702509eed661b06b0c5b74b16b00ad1fbcc",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "consumer_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "9634e5d3000d04c5ff5be5139fccf636e23ffa41bc11f62576541e4804d4a655",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "consumer_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "a081490bddaf0636479df5feb1f22276f0c6b0019796f59cc49c64bb886e9380",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "consumer_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "a401ec1f956c99dcbff9a2b21dc4319bb08cc9838479f16f1699d67181b88794",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "consumer_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "b7e2272316e3ff622efc383604c44d04f8909f91f1c0edbf370e14106cdaca1e",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "consumer_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "e42cc8aa11429518c8b7033dd742088b4138826e26125a4062c6080b91d4a75d",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "consumer_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "f3998cdda7d6f49531bf7d53923cae4f3c566f2964d294a73dca7dc21fb22cf7",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "inspection.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "38961c7113b488fecab46d2ff8dbc614471bce746709f5f5db282319177b04b1",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/rabbitmqstream/amqp/decode.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "038897a8a9d3719bbdf5243bfb4e615f5bc31ee5c4aaea5bef08b23eb893c7bf",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/rabbitmqstream/amqp/decode.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "318e77738969c0b613f0af697f587a3818e82674148705b87c18f1849f34dd9a",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/rabbitmqstream/amqp/decode.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "50c5ce9620d2c9d9737db5a2e1b12d35bd0e1f93a3a8cc1ad21d53047882356d",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/rabbitmqstream/amqp/decode.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "5842da7b8944a6ff0d0b6de7c6e8aeeb8932fc6f1b3798a10137239e957a2dfd",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/rabbitmqstream/amqp/decode.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "62dc6732bde281e8638fe33f2e36b64e9a72fcbf88302a6cd44320db822007e5",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/rabbitmqstream/amqp/decode.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "7fa3ce9bf48d97a861d82bb0e8e305e155ece13933baabc50cc44e53cc2dcca0",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/rabbitmqstream/amqp/decode.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "9721e22464f2831a89a368513fe8dc7155b3fc102e4f44d1517787f3d63b6ef1",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/rabbitmqstream/amqp/decode.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "a8f99d91766d999129b4a4e6a17f10a083bc6474471649984cbe1d97824dac5e",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/rabbitmqstream/amqp/decode.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "b75db78e66abc5e7e54fedad276a1b686548085407409f81245e6d1c1dd1aaef",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/rabbitmqstream/amqp/decode.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "b81d952e6fa9cf8c3ac58a46eb61cf1e5befda2b9af18d7926bea5148aefaa7a",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/rabbitmqstream/amqp/decode.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "c4e92ee8f95deef40ffb87e22b6ea00dadf2633c6bfa2c87c64821bde4d048fa",
+      "count": 2
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/rabbitmqstream/amqp/decode.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "c50cee8673f84f8268e81b808d4238dc9b672cd0861a06cb0742a713457f8f87",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/rabbitmqstream/amqp/decode.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "d3ea4d410fb244ab422d06f7a700677cf2af9f8a1d4822356df4a6faf2700d68",
+      "count": 2
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/rabbitmqstream/amqp/decode.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "e602e59c039174880c7209dbd5b29383402c751336d9d6e0f4684471fad4d34a",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/rabbitmqstream/amqp/decode.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "ebc48a0324439ec4401b4f22d06ac40af950c2522ee1c885125914955f6ba061",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/rabbitmqstream/amqp/decode.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "f3e8b39233a7c2cc28fae30f4ed1ed8c6fa2498711eaa6e3ebeab0a03572afc5",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/rabbitmqstream/amqp/types.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "06d2fbfecf5abc4ee65067aaeb063f57715c33db5b360dab35160ebd9874356e",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/rabbitmqstream/amqp/types.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "11d3358fdd63ccfeed106ce4b6f54b2d5399d31eddf06cc88d3dc843ec3ac8c5",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/rabbitmqstream/amqp/types.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "2dd7e7bfc74e99f66319b7776ccd1d6d585591132cd9963c7e7c8805f1c4903d",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/rabbitmqstream/amqp/types.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "4c42469e6bac12852a3040f664bf97b601bf3f5056b0b3599739904ba353ba39",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/rabbitmqstream/amqp/types.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "59606ed74ba58ea5d186bcc2167746940b10d4b7869f25c3c7c19a22eefa2ec7",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/rabbitmqstream/amqp/types.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "5ea31e9ae84504b2422376df037da4bce91dde06db8993bbcabc9fd8a50a64d3",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/rabbitmqstream/amqp/types.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "ca66d2c81d9f944c3de076ffba17ea2c64894ba65bd801b8a42fd824768f5ae1",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/rabbitmqstream/amqp/types.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "e3b84ace42d0a3ae9a76e4fb369e2e7ad324be4875d3dacfb3a8f6c2c1786587",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "internal/rabbitmqstream/amqp/types.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "ea739c13c8dbe4a7128383768ab4a501ed57893744d2960aa0103fcb3e400389",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "internal/rabbitmqstream/stream/aggregation.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "1210b259d7955a49aded277e7719fe9237de62b0b77b152d244b5d15e0c1db7d",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "internal/rabbitmqstream/stream/aggregation.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "266bb7663a461c42ab61dbc8de1e42a0bc917b142daaedfca6e43bfbb56fc62c",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "internal/rabbitmqstream/stream/aggregation.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "ffb9d6cbcc33284355b2d46465ef86d3fb185e0f14af79569fa64c44db7df459",
+      "count": 1
+    },
+    {
+      "rule_id": "callee-drops-context",
+      "path": "internal/rabbitmqstream/stream/client.go",
+      "message_key": "callee-drops-context",
+      "source_fingerprint": "7c721d1a99fbcc9083df1b5a8c2d5320d99290808bc7133e1fce1e895e1e07fa",
+      "count": 1
+    },
+    {
+      "rule_id": "callee-drops-context",
+      "path": "internal/rabbitmqstream/stream/client.go",
+      "message_key": "callee-drops-context",
+      "source_fingerprint": "874efcef32662ebab821e08ad1a8ad85952f1de215164f7bb65ed2f2ba867edb",
+      "count": 9
+    },
+    {
+      "rule_id": "callee-drops-context",
+      "path": "internal/rabbitmqstream/stream/client.go",
+      "message_key": "callee-drops-context",
+      "source_fingerprint": "8ad30bc67fa37a1a6cf0bc9fdad28495f670c213fa89b4425cbbf19f1e031b4f",
+      "count": 1
+    },
+    {
+      "rule_id": "callee-drops-context",
+      "path": "internal/rabbitmqstream/stream/client.go",
+      "message_key": "callee-drops-context",
+      "source_fingerprint": "8e9819d64c5557ad7ffad29337a4819fbd45228691d185fdae76e23da717fd81",
+      "count": 1
+    },
+    {
+      "rule_id": "mixed-atomic-access",
+      "path": "internal/rabbitmqstream/stream/client.go",
+      "message_key": "mixed-atomic-access",
+      "source_fingerprint": "414e6d33c3131323a63176c15abd21d41c497a0344670c7cf77d8e96b1b5e63a",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "internal/rabbitmqstream/stream/client.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "2a7de4832753336bc238611b118023b58cb0104e24e1687a2c506eda66b54f75",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "internal/rabbitmqstream/stream/client.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "9e1883d445c90164604486e130d340441e728f01d7423fc8dde896f8c362e4b3",
+      "count": 1
+    },
+    {
+      "rule_id": "callee-drops-context",
+      "path": "internal/rabbitmqstream/stream/environment.go",
+      "message_key": "callee-drops-context",
+      "source_fingerprint": "cd8472166265b8aa37269cbf5bb6577c1039b6008369295670a7564f4b538314",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "internal/rabbitmqstream/stream/environment.go",
+      "message_key": "nil-dereference",
+      "source_fingerprint": "74ee6444ae3f6450c1c7301c93790db2f2d0269b970dba1645cd460961081f23",
+      "count": 2
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "internal/rabbitmqstream/stream/environment.go",
+      "message_key": "nil-dereference",
+      "source_fingerprint": "86ecb4c9fd579c4982e855b1efce02c8908cb22f92ef0a893dfc07221b3d2186",
+      "count": 2
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "internal/rabbitmqstream/stream/environment.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "74ee6444ae3f6450c1c7301c93790db2f2d0269b970dba1645cd460961081f23",
+      "count": 2
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "internal/rabbitmqstream/stream/environment.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "86ecb4c9fd579c4982e855b1efce02c8908cb22f92ef0a893dfc07221b3d2186",
+      "count": 2
+    },
+    {
+      "rule_id": "sentinel-error-comparison",
+      "path": "internal/rabbitmqstream/stream/environment.go",
+      "message_key": "sentinel-comparison",
+      "source_fingerprint": "7c1c31198bcecaf480338a53883f03a3d062e2a3a66f54748eb8f5029ca2e475",
+      "count": 1
+    },
+    {
+      "rule_id": "callee-drops-context",
+      "path": "internal/rabbitmqstream/stream/lifecycle.go",
+      "message_key": "callee-drops-context",
+      "source_fingerprint": "3163143a26e68b286f18052c5d12272a9ff11411de74c6e230b6b3895fb98c73",
+      "count": 1
+    },
+    {
+      "rule_id": "call-without-context",
+      "path": "internal/rabbitmqstream/stream/operation_context_test.go",
+      "message_key": "call-without-context",
+      "source_fingerprint": "0a96bbf38a9134dfa7ae455ffa87ace27a459c7dace16f902edfdfcb68d4e78b",
+      "count": 1
+    },
+    {
+      "rule_id": "call-without-context",
+      "path": "internal/rabbitmqstream/stream/operation_context_test.go",
+      "message_key": "call-without-context",
+      "source_fingerprint": "c37eb5077e55376217e0be1076a7d844b59b78ca99588f6373d4867b9e7a6450",
+      "count": 2
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "internal/rabbitmqstream/stream/operation_context_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "52b885c39dfd151750200e7d78990f5a37680d40510cb8840fd1e808591540f9",
+      "count": 1
+    },
+    {
+      "rule_id": "callee-drops-context",
+      "path": "internal/rabbitmqstream/stream/producer.go",
+      "message_key": "callee-drops-context",
+      "source_fingerprint": "3d1a8c1ffc669b926208013c275c239905cec4409a5dedcedbb324c625a15e5d",
+      "count": 1
+    },
+    {
+      "rule_id": "callee-drops-context",
+      "path": "internal/rabbitmqstream/stream/producer.go",
+      "message_key": "callee-drops-context",
+      "source_fingerprint": "cc99b78aa762393edbcaa0962224e15689a851d5a45b55d55b68abd47bffef40",
+      "count": 1
+    },
+    {
+      "rule_id": "callee-drops-context",
+      "path": "internal/rabbitmqstream/stream/producer.go",
+      "message_key": "callee-drops-context",
+      "source_fingerprint": "d8a8963f6aec1dbd1887dff9ac184d0c680a23821869281f9c2aaa88a5a43072",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "internal/rabbitmqstream/stream/producer.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "c43f55f90d69f621c72c4bb2f7ebc61f56bc6662bd089497f3d4a2e0a2478c4c",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "internal/rabbitmqstream/stream/protocol_string_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "4773b8e7ba1ab9ff30bef933c61fa9a79d84a85668d6439f8852fa4ef287bbb5",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "internal/rabbitmqstream/stream/protocol_string_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "86a8a85c482db3cfebc03b1a095ecd139c5bd12b7a8d35bf4dc904ffbf600f22",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "internal/rabbitmqstream/stream/server_frame.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "421342035f344eecc018c3eb0b62dd0a411aebdce7f5c648bde8dc0f2ef8fc68",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "internal/rabbitmqstream/stream/server_frame.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "7d9aec77904f41849814d3fec256f23e319fc764ec0f1ab71b7b2dbe5e296613",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "internal/rabbitmqstream/stream/server_frame.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "9cbf57f7bb547773b48fcd2f5b666e468f7be4612953d3576ce687da2ea41061",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "internal/rabbitmqstream/stream/server_frame.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "9de170ef60f9944c6dca213934c8cc2bc3b4c2eea78fcac68fdb3f3d54b7776c",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "internal/rabbitmqstream/stream/server_frame.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "bbc71d7833b79acf57fbc5f8774c559f5f6766245dae52c7c8211fb78aa21a51",
+      "count": 1
+    },
+    {
+      "rule_id": "unused-struct-write",
+      "path": "internal/rabbitmqstream/stream/server_frame.go",
+      "message_key": "unusedwrite",
+      "source_fingerprint": "9152da54dbc01b0ffab6562ab7aebf4ad7ed28be41b8e8132e35b0a7345579ed",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "internal/rabbitmqstream/stream/socket_context_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "51d9355cd71cbc22c1a1aef61fa8be3e17570d891b4b8b43bf9a247bb6d8e9dd",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "internal/rabbitmqstream/stream/socket_context_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "70c7b5836d936c45b86d46e7009e524daeff31d05c9491c574774ffa5471350f",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "internal/rabbitmqstream/stream/socket_context_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "d6c0d216c66e2787974626018fcfbd5b931ed79d3b2d2f95653b23cd0f27fd97",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "internal/rabbitmqstream/stream/super_stream_producer.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "8421575c22d224f8b6c649aa1a811beb946c5d60f329dffed1b9282b2e5e84c6",
+      "count": 2
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "internal/rabbitmqstream/stream/super_stream_producer.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "bfc6b76023d3ce6a0b6623db9c8783c848f3aaacb8028541fbe14a5f18427324",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "internal/rabbitmqstream/stream/unconfirmed_admission_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "6031193b61497ca49da11a43f4616d8a79dba52badc8ddf670ebe1961fd6059a",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "internal/rabbitmqstream/stream/unconfirmed_admission_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "cd02f5d88e5ea96781c72a0996a49d75fc527e73b7e39d73a1a7b1a762aeaa41",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "internal/rabbitmqstream/stream/unconfirmed_admission_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "1254eab7715d9b6ffa6b14784d4b3d834c466698d7c83f4d6d9b09a5c4253c31",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "internal/rabbitmqstream/stream/unconfirmed_admission_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "85682a006487528923101f89146ecfe2130bb687a2776d916588da55770c5f0b",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "internal/rabbitmqstream/stream/unconfirmed_admission_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "f08c9a17537f3bd61172ced3023ca0f536501cb6cb59f5f801417674560626f3",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "native_publication_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "3830b3845156621265e813be29fdbf9746904f6b62f26b3e2122b782617f65a0",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "native_publication_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "8da317f755524acac746ee22736dccf377b7be795b947bca07f6661c7e566c47",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "native_publication_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "a1a4a2bf8e87ee69ad34b7a9f27c5046c41a5084c24ec1415aed146e26e4835c",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "native_publication_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "c2ecc38b0f5abc3fbc3b4c47568ed4d6f40baf9bd954b3157f79b5580d49eceb",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "notification_lifecycle_test.go",
+      "message_key": "nil-dereference",
+      "source_fingerprint": "bb980a17b20eebbdc88fe48c2543d628b2dc9757fab92435dc86d57c45b5532b",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "replay.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "6419e49f8ec434337e2fd1af03a3cea6e07ce10938b9bb2fdb9ea7b1f9e0993b",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "replay.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "b115c03e4873eb7468d401384466a70d84ccb7ac897b1388456e53e5de50fd94",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "retry_replay_contract_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "f85f65d32a175237b9c8e792628990ec82fae0424c0b3acd45063f1f5838c6cd",
+      "count": 1
+    }
+  ]
+}
