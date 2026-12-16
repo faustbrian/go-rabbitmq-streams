@@ -1,0 +1,12 @@
+{
+  "schema_version": 2,
+  "entries": [
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "otel.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "6cbf51facc1542a74c7660bfe64208aa68678883ca108d3712f9163869f197a9",
+      "count": 1
+    }
+  ]
+}
