@@ -2,6 +2,13 @@
   "schema_version": 2,
   "entries": [
     {
+      "rule_id": "context/no-background",
+      "path": "otel.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "7648c7facc51f577c88568b1b7409686980753d81714245b8e599186cec897b8",
+      "count": 1
+    },
+    {
       "rule_id": "missing-enum-switch-case",
       "path": "otel.go",
       "message_key": "missing-cases",
