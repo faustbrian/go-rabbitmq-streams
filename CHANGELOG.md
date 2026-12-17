@@ -10,6 +10,15 @@
 
 ### Changed
 
+- Run CI with this repository's own `scripts/check.sh` and standard tools
+  pinned in `tools/go.mod`: `go vet`, race-enabled tests, glippy, govulncheck,
+  gosec, gitleaks and apidiff. The RabbitMQ adapter's integration tests run
+  against the same broker topology as before, started by the repository's
+  own `tools/testenv`. The repository no longer depends on
+  go-library-tools; `.golib.yaml`, `modules.json`, `packages.json`, the
+  Makefile, the cspell setup, the API text baselines and the `.verification`
+  evidence are removed.
+
 - Prepare the root v2 module path and release metadata for the documented
   delivery-admission and shutdown contract changes. Root source stays on main
   at the repository root. Require Go 1.27.2; unrelated v1 adapter cohorts are
