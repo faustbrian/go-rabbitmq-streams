@@ -16,12 +16,6 @@ without dependency vendoring or a downstream `replace` directive. See the
 Its dependency graph, including OpenTelemetry, remains isolated from imports
 of the root policy module.
 
-This adapter belongs to Golib's integration and data movement family. See the
-versioned [v1.4.0 ecosystem
-index](https://github.com/faustbrian/go-library-tools/blob/v1.8.4/docs/ecosystem/README.md)
-and its [Integration and data movement family](https://github.com/faustbrian/go-library-tools/blob/v1.8.4/docs/ecosystem/design-language.md#package-families-and-selection)
-for package selection and shared lifecycle conventions.
-
 ## Install
 
 This stable module requires Go 1.27.2.

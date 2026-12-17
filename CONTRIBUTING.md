@@ -4,7 +4,8 @@
 
 1. Read [`AGENTS.md`](AGENTS.md) and the affected module's docs.
 2. Run the focused standalone Go tests for the affected package.
-3. Identify owned dependencies and reverse dependants in `modules.json`.
+3. Identify dependants among this repository's modules (`.`, `adapters/otel`,
+   `adapters/rabbitmq`, `otel`, `rabbitmq`).
 4. Preserve unrelated work and generated/corpus provenance.
 
 ## Changes
@@ -28,8 +29,7 @@ RabbitMQ Streams protocol, wire mapping, confirmation, offset, replay,
 security, and Super Stream changes must update the canonical adapter's
 [specification decision register](adapters/rabbitmq/docs/specification-decisions.md).
 
-Explicit full mutation qualification must finish with zero surviving viable
-mutants; mutation is not required for every ordinary edit.
+Mutation testing is optional and local, not a required PR status.
 
 Do not add package-local workflows, permanent replacements, machine-specific
 paths, bypass flags, broad mutation exclusions, or aggregate quality metrics
@@ -39,8 +39,7 @@ that hide a failing package.
 
 Use Go 1.27.2 for verification. Public module minimums and the distinct
 root/adapter/facade major identities remain unchanged. From the root, run
-standalone untagged tests without sibling repositories or building the verifier
-release from source:
+standalone untagged tests without sibling repositories:
 
 ```bash
 GOWORK=off go test ./... -count=1 -timeout=3m
@@ -50,68 +49,50 @@ Run the same command from an affected nested module for its own tests. Do not
 mix root-v1 telemetry types with root-v2 policy or RabbitMQ adapter/facade types.
 No goal ledger is a contributor prerequisite.
 
-`make check` and `make ci` use the checksum-qualified public CLI and bounded
-`--local --all` verification, including deterministic Go tests, saved fuzz seeds
-and the named races below. Committed-range CI additionally selects short active
-fuzz smoke for affected targets; base-free Make commands do not explore fuzz
-inputs. The RabbitMQ adapter still declares the
-`rabbitstream` service and `integration` tag; manifest-driven checks require
-its Docker-backed broker fixture. Root, telemetry adapter and both compatibility
-facades declare no services or test tags. Direct untagged Go tests are not
-equivalent to live-broker qualification.
+`scripts/check.sh` runs the same checks as CI: `go vet`, `go test -race`, the
+glippy lint configured in `.glippy.toml`, govulncheck and gosec, for every
+module. Tool versions are pinned in `tools/go.mod`, so the Go toolchain is the
+only prerequisite. Run one step with `scripts/check.sh test` (or `vet`, `lint`,
+`vuln`, `gosec`). `API_BASE=<commit> scripts/check.sh api` fails on
+incompatible API changes since that commit; CI runs it against the pull
+request's base. CI also runs a short fuzz smoke for each registered fuzz
+target.
 
-Two selected races run once with a combined three-minute declared budget.
-The root assertion distinguishes caller timeout from actual completed cleanup;
-the adapter assertion requires close to cancel and join reconnect opening and
-close the late resource exactly once:
+The RabbitMQ adapter's `integration` tests need a live broker topology: a
+standalone broker behind a fault-injection proxy, a three-node cluster and a
+TLS broker. `tools/testenv` starts them in Docker, runs a command with their
+connection settings and removes them again; CI runs:
 
 ```bash
-GOWORK=off go test -race . -run '^TestShutdownWaitTimeoutDoesNotPublishCleanupCompletion$' -count=1 -timeout=90s
-(cd adapters/rabbitmq && GOWORK=off go test -race . -run '^TestTransportCloseCancelsAndJoinsReconnectOpening$' -count=1 -timeout=90s)
+cd tools && GOWORK=off go run ./testenv -services=rabbitstream -- \
+  bash -c 'cd ../adapters/rabbitmq && GOWORK=off go test -tags=integration -count=1 -timeout=20m ./...'
 ```
 
+Root, telemetry adapter and both compatibility facades need no services or
+test tags. Direct untagged Go tests are not live-broker qualification.
+
 Normal tests execute saved fuzz seeds, not active exploration. For an affected
-boundary, choose one target and package; optional local mutation is package-scoped:
+boundary, choose one target and package:
 
 ```bash
 GOWORK=off go test . -run '^$' -fuzz '^FuzzMessageValidationAndOwnership$' -fuzztime=2s -timeout=2m
-golib mutation --module . --package .
 ```
 
 Agent-run Go commands must use a task-owned disposable `GOCACHE` and remove it
 after the bounded run.
 
-Shared PR, main and scheduled CI use the bounded route. `make check-full` and
-the explicit `release_dry_run` workflow input retain full assurance, including
-mutation, coverage, race, API/security checks, adapter conformance and all ten
-fuzz targets. Eight retain 100-iteration budgets and the two private bounded
-wire decoders retain 1,000 iterations, each with a two-minute timeout; the
-three benchmark operations retain 100ms budgets and 20-minute limits. Adapter
-conformance retains its selected wire, confirmation, offset, replay, topology,
-security and cancellation assertions with a ten-minute limit. Live broker/TLS
-and topology changes require their actual fixtures and service evidence, not
-just the named fake-transport races.
+glippy accepts the existing findings recorded in each module's
+`.glippy-baseline.json`; new findings fail. Fix a finding, or suppress it
+inline with `//glippy:ignore <rule> <reason>`. Secret scanning runs gitleaks
+with `.gitleaks.toml`; reviewed false positives go in `.gitleaksignore` as
+exact finding fingerprints.
 
-`make specification-check` is offline; `make specification-check-online` and
-full qualification retain online source authority. For a deliberate release,
-run `golib release check --module .` and `golib release dry-run --module .`,
-selecting the actual nested directory instead of `.` when appropriate. Rehearsal
-does not publish, and one module's release does not release its adapters or
-facades. Report unavailable or failing commands without claiming release
-readiness from ordinary verification.
+One module's release does not release its adapters or facades.
 
 ## Adding A Module
 
 Follow [repository structure policy](AGENTS.md#repository-structure). New modules
-require an explicit purpose, ownership boundary, dependency review, package
-catalog entry, full quality gates, documentation, changelog, license, security
-policy, compatibility plan, and release dry-run.
+require an explicit purpose, ownership boundary, dependency review, full
+quality gates, documentation, changelog, license, security policy and
+compatibility plan.
 
-## Source Documentation
-
-Install the checksum-pinned public verifier declared in `.golib.yaml`.
-`make source-docs-check` validates objective Go comment, marker, link and
-generated-producer structure; `make check`, `make check-full` and `make ci`
-require it before their existing checks. Shared CI runs the same strict
-contract and includes its result in Required. This is structural enforcement,
-not a substitute for source-truth review or behavioral verification.

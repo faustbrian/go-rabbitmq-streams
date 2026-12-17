@@ -17,11 +17,6 @@ independently from main. Existing v1 adapters retain root-v1 type identities;
 they cannot be mixed with root-v2 configurations, producers, or consumers.
 See the [migration guide](docs/migration.md) for the supported cohorts.
 
-For the shared construction, ownership, lifecycle, and integration vocabulary,
-see the versioned [v1.8.4 Golib ecosystem
-index](https://github.com/faustbrian/go-library-tools/blob/v1.8.4/docs/ecosystem/README.md)
-and its [Integration and data movement family](https://github.com/faustbrian/go-library-tools/blob/v1.8.4/docs/ecosystem/design-language.md#package-families-and-selection).
-
 | Use `rabbitstream` | Use [`queue`](https://github.com/faustbrian/go-queue) |
 | --- | --- |
 | retained event histories | jobs and commands |
@@ -191,11 +186,10 @@ handlers, and deployment environment.
 ## Development
 
 Use `GOWORK=off go test ./... -count=1 -timeout=3m` for standalone untagged
-tests from the affected module. `make check` and `make ci` use bounded public
-verification; the RabbitMQ adapter retains its real broker service and
-integration-tag prerequisites. `make check-full` retains full qualification.
-See [CONTRIBUTING.md](CONTRIBUTING.md) for targeted lifecycle races, active
-fuzzing and explicit release boundaries.
+tests from the affected module. `scripts/check.sh` runs the same checks as CI;
+the RabbitMQ adapter's integration tests run against a real broker topology
+that `tools/testenv` starts in Docker. See [CONTRIBUTING.md](CONTRIBUTING.md)
+for integration tests and active fuzzing.
 
 ## License
 
